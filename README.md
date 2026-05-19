@@ -1,0 +1,3 @@
+arkadaşlarımıın attığı git depolarına da bakarsanız çok sağlıklı olur 
+:))
+şimdiden görüşleriniz için teşekkürler.....
